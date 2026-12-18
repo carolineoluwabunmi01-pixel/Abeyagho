@@ -1,0 +1,24 @@
+Abeyagho_Multimedia_Newsroom_Upgrade/
+│
+├── public/
+│   ├── index.html
+│   ├── article.html
+│   ├── article.js
+│   ├── about.html
+│   ├── contact.html
+│   ├── advertise.html
+│   ├── styles.css
+│   ├── app.js
+│   │
+│   └── admin/
+│       ├── index.html
+│       ├── admin.css
+│       └── admin.js
+│
+├── src/
+│   ├── schema.sql
+│   └── worker.js
+│
+├── wrangler.toml
+│
+└── README_CLOUDFLARE_SETUP.md
